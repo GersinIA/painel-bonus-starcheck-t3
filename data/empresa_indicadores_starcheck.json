@@ -1,0 +1,38 @@
+{
+  "JULHO": {
+    "financeiro": true,
+    "qualidade": false,
+    "producao_por_cidade": {
+      "SÃO LUIS": true,
+      "BACABAL": true,
+      "BALSAS": true,
+      "PINHEIRO": true,
+      "CODÓ": true,
+      "CAXIAS": true
+    }
+  },
+  "AGOSTO": {
+    "financeiro": false,
+    "qualidade": false,
+    "producao_por_cidade": {
+      "SÃO LUIS": true,
+      "BACABAL": false,
+      "BALSAS": true,
+      "PINHEIRO": true,
+      "CODÓ": true,
+      "CAXIAS": true
+    }
+  },
+  "SETEMBRO": {
+    "financeiro": true,
+    "qualidade": false,
+    "producao_por_cidade": {
+      "SÃO LUIS": true,
+      "BACABAL": true,
+      "BALSAS": true,
+      "PINHEIRO": true,
+      "CODÓ": true,
+      "CAXIAS": true
+    }
+  }
+}
